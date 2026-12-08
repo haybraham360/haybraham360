@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.2" fill="#EEEDFF" opacity="0.10"/>
+  </pattern>
+</defs>
+<rect width="600" height="250" rx="16" fill="#15173A"/>
+<rect width="600" height="250" rx="16" fill="url(#dots)"/>
+<rect x="0.75" y="0.75" width="598.5" height="248.5" rx="15.5" fill="none" stroke="#7EE0A1" stroke-opacity="0.35" stroke-width="1.5"/>
+<circle cx="44" cy="52" r="7" fill="#7EE0A1"/>
+<text x="62" y="62" font-size="28" font-weight="750" letter-spacing="-0.6" fill="#EEEDFF">Ledger-Eval</text>
+
+<text x="36" y="112" font-size="17" font-weight="400" fill="#AFAED8">Tests whether AI models get payments,</text><text x="36" y="137" font-size="17" font-weight="400" fill="#AFAED8">ledgers and the Nigeria Tax Act 2025</text><text x="36" y="162" font-size="17" font-weight="400" fill="#AFAED8">right, and finds where they don't.</text>
+<text x="36" y="220" font-size="14" font-weight="600" fill="#7EE0A1">Python  /  TypeScript  /  LLM evals</text>
+<rect x="430" y="84" width="96" height="6" rx="3" fill="#EEEDFF" fill-opacity="0.25" transform="translate(0 7)"/><path d="M546 94 l6 6 l11 -12" fill="none" stroke="#7EE0A1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="430" y="112" width="96" height="6" rx="3" fill="#EEEDFF" fill-opacity="0.25" transform="translate(0 7)"/><path d="M546 122 l6 6 l11 -12" fill="none" stroke="#7EE0A1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="430" y="140" width="96" height="6" rx="3" fill="#EEEDFF" fill-opacity="0.25" transform="translate(0 7)"/><rect x="422" y="136" width="154" height="24" rx="6" fill="#FF8FAB" fill-opacity="0.12"/><path d="M548 143 l11 11 M559 143 l-11 11" stroke="#FF8FAB" stroke-width="3" stroke-linecap="round"/><rect x="430" y="168" width="96" height="6" rx="3" fill="#EEEDFF" fill-opacity="0.25" transform="translate(0 7)"/><path d="M546 178 l6 6 l11 -12" fill="none" stroke="#7EE0A1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="430" y="196" width="96" height="6" rx="3" fill="#EEEDFF" fill-opacity="0.25" transform="translate(0 7)"/><path d="M546 206 l6 6 l11 -12" fill="none" stroke="#7EE0A1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

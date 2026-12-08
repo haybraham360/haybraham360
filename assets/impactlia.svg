@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.2" fill="#EEEDFF" opacity="0.10"/>
+  </pattern>
+</defs>
+<rect width="600" height="250" rx="16" fill="#15173A"/>
+<rect width="600" height="250" rx="16" fill="url(#dots)"/>
+<rect x="0.75" y="0.75" width="598.5" height="248.5" rx="15.5" fill="none" stroke="#5CE1E6" stroke-opacity="0.35" stroke-width="1.5"/>
+<circle cx="44" cy="52" r="7" fill="#5CE1E6"/>
+<text x="62" y="62" font-size="28" font-weight="750" letter-spacing="-0.6" fill="#EEEDFF">Impactlia</text>
+
+<text x="36" y="112" font-size="17" font-weight="400" fill="#AFAED8">Shows the blast radius of a pull</text><text x="36" y="137" font-size="17" font-weight="400" fill="#AFAED8">request before you merge: what a</text><text x="36" y="162" font-size="17" font-weight="400" fill="#AFAED8">change can reach, and what to test.</text>
+<text x="36" y="220" font-size="14" font-weight="600" fill="#5CE1E6">TypeScript  /  Postgres</text>
+<circle cx="500" cy="150" r="26" fill="none" stroke="#5CE1E6" stroke-opacity="0.7" stroke-width="1.5" stroke-dasharray="4 6"/><circle cx="500" cy="150" r="50" fill="none" stroke="#5CE1E6" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="4 6"/><circle cx="500" cy="150" r="74" fill="none" stroke="#5CE1E6" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="4 6"/><circle cx="526" cy="150" r="5" fill="#5CE1E6" fill-opacity="1"/><circle cx="482" cy="131" r="5" fill="#5CE1E6" fill-opacity="1"/><circle cx="535" cy="185" r="4" fill="#5CE1E6" fill-opacity="0.7"/><circle cx="451" cy="158" r="4" fill="#5CE1E6" fill-opacity="0.7"/><circle cx="510" cy="77" r="3" fill="#5CE1E6" fill-opacity="0.45"/><circle cx="440" cy="193" r="3" fill="#5CE1E6" fill-opacity="0.45"/><circle cx="570" cy="126" r="3" fill="#5CE1E6" fill-opacity="0.45"/><rect x="490" y="140" width="20" height="20" rx="4" fill="#EEEDFF"/>
+</svg>

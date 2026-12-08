@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.2" fill="#EEEDFF" opacity="0.10"/>
+  </pattern>
+</defs>
+<rect width="600" height="250" rx="16" fill="#15173A"/>
+<rect width="600" height="250" rx="16" fill="url(#dots)"/>
+<rect x="0.75" y="0.75" width="598.5" height="248.5" rx="15.5" fill="none" stroke="#FFC857" stroke-opacity="0.35" stroke-width="1.5"/>
+<circle cx="44" cy="52" r="7" fill="#FFC857"/>
+<text x="62" y="62" font-size="28" font-weight="750" letter-spacing="-0.6" fill="#EEEDFF">FilingLens</text>
+
+<text x="36" y="112" font-size="17" font-weight="400" fill="#AFAED8">Answers questions about SEC 10-K</text><text x="36" y="137" font-size="17" font-weight="400" fill="#AFAED8">filings and cites a source for every</text><text x="36" y="162" font-size="17" font-weight="400" fill="#AFAED8">answer. Numbers come from code.</text>
+<text x="36" y="220" font-size="14" font-weight="600" fill="#FFC857">Python  /  RAG  /  SEC EDGAR</text>
+<rect x="420" y="82" width="124" height="150" rx="10" fill="#1E2150" stroke="#FFC857" stroke-opacity="0.5"/><rect x="434" y="94" width="40" height="8" rx="4" fill="#FFC857" fill-opacity="0.8"/><rect x="438" y="112" width="80" height="6" rx="3" fill="#EEEDFF" fill-opacity="0.25"/><rect x="438" y="130" width="92" height="6" rx="3" fill="#EEEDFF" fill-opacity="0.25"/><rect x="438" y="148" width="70" height="6" rx="3" fill="#EEEDFF" fill-opacity="0.25"/><rect x="438" y="184" width="86" height="6" rx="3" fill="#EEEDFF" fill-opacity="0.25"/><rect x="438" y="202" width="60" height="6" rx="3" fill="#EEEDFF" fill-opacity="0.25"/><rect x="432" y="163" width="100" height="16" rx="4" fill="#FFC857" fill-opacity="0.25"/><rect x="438" y="168" width="84" height="6" rx="3" fill="#FFC857"/><path d="M532 171 H560" stroke="#FFC857" stroke-width="2" stroke-linecap="round"/><circle cx="570" cy="171" r="11" fill="#FFC857"/><text x="570" y="176" text-anchor="middle" font-size="13" font-weight="800" fill="#15173A">1</text>
+</svg>

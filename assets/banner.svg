@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.2" fill="#EEEDFF" opacity="0.10"/>
+  </pattern>
+</defs>
+<style>
+  .draw { stroke-dasharray: 400; stroke-dashoffset: 400; animation: draw 1.4s ease-out forwards; }
+  .pop { opacity: 0; animation: pop .6s ease-out forwards; }
+  .ring { transform-origin: 930px 170px; opacity: 0; animation: ring 2.4s ease-out .2s 1 forwards; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  @keyframes pop { to { opacity: 1; } }
+  @keyframes ring { 0% { transform: scale(.2); opacity: .7; } 100% { transform: scale(3.2); opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) {
+    .draw { animation: none; stroke-dashoffset: 0; }
+    .pop { animation: none; opacity: 1; }
+    .ring { display: none; }
+  }
+</style>
+<rect width="1200" height="340" rx="18" fill="#15173A"/>
+<rect width="1200" height="340" rx="18" fill="url(#dots)"/>
+<text x="64" y="138" font-size="62" font-weight="800" letter-spacing="-1.8" fill="#EEEDFF">Abraham Adewole</text>
+<text x="66" y="186" font-size="24" font-weight="500" fill="#EEEDFF">I build AI products that have to be right.</text>
+<text x="66" y="222" font-size="18" fill="#AFAED8">Full-stack engineer working on finance,</text>
+<text x="66" y="248" font-size="18" fill="#AFAED8">healthcare and developer tools.</text>
+<circle class="ring" cx="930" cy="170" r="30" fill="none" stroke="#EEEDFF" stroke-width="2"/>
+<line class="draw" style="animation-delay:0.0s" x1="930" y1="170" x2="1010" y2="120" stroke="#EEEDFF" stroke-opacity="0.18" stroke-width="1.5"/><circle class="pop" style="animation-delay:0.6s" cx="1010" cy="120" r="4" fill="#EEEDFF" fill-opacity="0.35"/><line class="draw" style="animation-delay:0.1s" x1="930" y1="170" x2="1020" y2="215" stroke="#EEEDFF" stroke-opacity="0.18" stroke-width="1.5"/><circle class="pop" style="animation-delay:0.7s" cx="1020" cy="215" r="4" fill="#EEEDFF" fill-opacity="0.35"/><line class="draw" style="animation-delay:0.2s" x1="930" y1="170" x2="850" y2="225" stroke="#EEEDFF" stroke-opacity="0.18" stroke-width="1.5"/><circle class="pop" style="animation-delay:0.8s" cx="850" cy="225" r="4" fill="#EEEDFF" fill-opacity="0.35"/><line class="draw" style="animation-delay:0.3s" x1="930" y1="170" x2="855" y2="120" stroke="#EEEDFF" stroke-opacity="0.18" stroke-width="1.5"/><circle class="pop" style="animation-delay:0.9s" cx="855" cy="120" r="4" fill="#EEEDFF" fill-opacity="0.35"/><line class="draw" style="animation-delay:0.4s" x1="930" y1="170" x2="1160" y2="150" stroke="#EEEDFF" stroke-opacity="0.18" stroke-width="1.5"/><circle class="pop" style="animation-delay:1.0s" cx="1160" cy="150" r="4" fill="#EEEDFF" fill-opacity="0.35"/><line class="draw" style="animation-delay:0.5s" x1="930" y1="170" x2="700" y2="180" stroke="#EEEDFF" stroke-opacity="0.18" stroke-width="1.5"/><circle class="pop" style="animation-delay:1.1s" cx="700" cy="180" r="4" fill="#EEEDFF" fill-opacity="0.35"/><line class="draw" style="animation-delay:0.3s" x1="930" y1="170" x2="1080" y2="70" stroke="#5CE1E6" stroke-width="2.5" stroke-linecap="round"/><g class="pop" style="animation-delay:0.50s"><circle cx="1080" cy="70" r="16" fill="#5CE1E6" fill-opacity="0.18"/><circle cx="1080" cy="70" r="8" fill="#5CE1E6"/><text x="1098" y="75" text-anchor="start" font-size="15" font-weight="600" fill="#EEEDFF">Impactlia</text></g><line class="draw" style="animation-delay:0.5s" x1="930" y1="170" x2="1080" y2="240" stroke="#FFC857" stroke-width="2.5" stroke-linecap="round"/><g class="pop" style="animation-delay:0.75s"><circle cx="1080" cy="240" r="16" fill="#FFC857" fill-opacity="0.18"/><circle cx="1080" cy="240" r="8" fill="#FFC857"/><text x="1098" y="245" text-anchor="start" font-size="15" font-weight="600" fill="#EEEDFF">FilingLens</text></g><line class="draw" style="animation-delay:0.7s" x1="930" y1="170" x2="780" y2="270" stroke="#7EE0A1" stroke-width="2.5" stroke-linecap="round"/><g class="pop" style="animation-delay:1.00s"><circle cx="780" cy="270" r="16" fill="#7EE0A1" fill-opacity="0.18"/><circle cx="780" cy="270" r="8" fill="#7EE0A1"/><text x="762" y="275" text-anchor="end" font-size="15" font-weight="600" fill="#EEEDFF">Ledger-Eval</text></g><line class="draw" style="animation-delay:0.9s" x1="930" y1="170" x2="770" y2="85" stroke="#FF8FAB" stroke-width="2.5" stroke-linecap="round"/><g class="pop" style="animation-delay:1.25s"><circle cx="770" cy="85" r="16" fill="#FF8FAB" fill-opacity="0.18"/><circle cx="770" cy="85" r="8" fill="#FF8FAB"/><text x="752" y="90" text-anchor="end" font-size="15" font-weight="600" fill="#EEEDFF">GeneBridge</text></g>
+<circle cx="930" cy="170" r="13" fill="#EEEDFF"/>
+<circle cx="930" cy="170" r="5" fill="#15173A"/>
+</svg>

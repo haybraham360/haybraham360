@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.2" fill="#EEEDFF" opacity="0.10"/>
+  </pattern>
+</defs>
+<rect width="1200" height="210" rx="16" fill="#15173A"/>
+<rect width="1200" height="210" rx="16" fill="url(#dots)"/>
+<rect x="0.75" y="0.75" width="1198.5" height="208.5" rx="15.5" fill="none" stroke="#A99BFF" stroke-opacity="0.35" stroke-width="1.5"/>
+<circle cx="44" cy="52" r="7" fill="#A99BFF"/>
+<text x="62" y="62" font-size="28" font-weight="750" letter-spacing="-0.6" fill="#EEEDFF">Optics Framework</text>
+
+<text x="36" y="112" font-size="17" font-weight="400" fill="#AFAED8">Open-source test automation for Android, iOS, web and smart TVs.</text><text x="36" y="137" font-size="17" font-weight="400" fill="#AFAED8">I contribute fixes to its SDK, verifier checks, reports and project validation.</text>
+<text x="36" y="180" font-size="14" font-weight="600" fill="#A99BFF">3 merged pull requests  /  7 in review</text>
+<path d="M940 100 Q1030 38 1120 100 Q1030 162 940 100 Z" fill="none" stroke="#A99BFF" stroke-width="3"/><circle cx="1030" cy="100" r="30" fill="#A99BFF" fill-opacity="0.2" stroke="#A99BFF" stroke-width="2"/><circle cx="1030" cy="100" r="13" fill="#A99BFF"/><circle cx="1035" cy="95" r="4" fill="#EEEDFF"/><path d="M900 50 v-14 h14 M1160 50 v-14 h-14 M900 150 v14 h14 M1160 150 v14 h-14" fill="none" stroke="#EEEDFF" stroke-opacity="0.4" stroke-width="2"/>
+</svg>
