@@ -5,15 +5,14 @@
   </pattern>
 </defs>
 <style>
-  .draw { stroke-dasharray: 400; stroke-dashoffset: 400; animation: draw 1.4s ease-out forwards; }
-  .pop { opacity: 0; animation: pop .6s ease-out forwards; }
-  .ring { transform-origin: 930px 170px; opacity: 0; animation: ring 2.4s ease-out .2s 1 forwards; }
-  @keyframes draw { to { stroke-dashoffset: 0; } }
-  @keyframes pop { to { opacity: 1; } }
+  .draw { stroke-dasharray: 400; animation: draw 1.4s ease-out backwards; }
+  .pop { animation: pop .6s ease-out backwards; }
+  .ring { transform-origin: 930px 170px; opacity: 0; animation: ring 2.4s ease-out .2s 1; }
+  @keyframes draw { from { stroke-dashoffset: 400; } to { stroke-dashoffset: 0; } }
+  @keyframes pop { from { opacity: 0; } to { opacity: 1; } }
   @keyframes ring { 0% { transform: scale(.2); opacity: .7; } 100% { transform: scale(3.2); opacity: 0; } }
   @media (prefers-reduced-motion: reduce) {
-    .draw { animation: none; stroke-dashoffset: 0; }
-    .pop { animation: none; opacity: 1; }
+    .draw, .pop { animation: none; }
     .ring { display: none; }
   }
 </style>
